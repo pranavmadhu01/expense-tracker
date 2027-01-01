@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What’s new in Hello Pocket</title>
+<meta name="description" content="What changed in each version of Hello Pocket.">
+<link rel="icon" href="img/icon.png">
+<style>
+/* The same colors, sizes and corners as the app (src/theme.rs). */
+@font-face { font-family: Inter; src: url(Inter.woff2); font-display: swap; }
+@font-face { font-family: Inter; src: url(Inter-SemiBold.woff2); font-weight: 600; font-display: swap; }
+@font-face { font-family: Logo; src: url(Logo.woff2); font-weight: 700; font-display: swap; } /* only for the name */
+:root { color-scheme: light dark;
+  --bg: #f6f5f1; --card: #fff; --ink: #111214; --muted: #66676c; --line: #e8e6e0; --edge: #d2d0c9; }
+@media (prefers-color-scheme: dark) { :root {
+  --bg: #000; --card: #111214; --ink: #f4f4f6; --muted: #94959b; --line: #26272b; --edge: #3c3d43; } }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, system-ui, sans-serif; }
+nav { display: flex; align-items: center; gap: 10px; padding: 16px max(5vw, 20px); background: #33205c; color: #fff; }
+.name { display: flex; align-items: center; gap: 10px; margin-right: auto; font: 700 26px/1 Logo, Inter, sans-serif; }
+nav img { width: 36px; height: 36px; }
+nav a { color: #fff; text-decoration: none; }
+nav a:not(.name) { font-size: 16px; padding: 10px 0; }
+nav a:not(.name):hover { text-decoration: underline; }
+main { max-width: 680px; margin: auto; padding: 56px 16px; display: grid; gap: 24px; }
+h1 { font-size: clamp(38px, 5.6vw, 64px); line-height: 1.02; font-weight: 600; letter-spacing: -.04em; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px; display: grid; gap: 12px; }
+h2 { font-size: 18px; font-weight: 600; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
+time { font-size: 14px; font-weight: 400; color: var(--muted); }
+h3 { font-size: 16px; line-height: 1.2; font-weight: 600; margin-top: 8px; }
+ul { padding-left: 20px; display: grid; gap: 6px; }
+.card p { color: var(--muted); }
+</style>
+</head>
+<body>
+<nav><a class="name" href="./"><img src="img/icon.png" alt="">Hello Pocket</a><a href="./#get">Download</a></nav>
+<main>
+<h1>What’s new</h1>
+<section class="card"><h2>0.1.0-beta.5<time datetime="2027-01-01">1 January 2027</time></h2>
+<h3>Added</h3>
+<ul><li>Lend with a credit card: when you pay for someone with your card, choose the card under Lend. It is on the card&#x27;s bill, but it isn&#x27;t your spending. If a shop gives the money back to the card, choose the card under &quot;You got&quot;.</li></ul>
+<h3>Changed</h3>
+<ul><li>Update both devices. They still sync if one of them has the older version, but that one counts what you lend with a card wrongly.</li><li>The app is now called Hello Pocket, and has a new icon. Your data stays where it is. On a Mac, quit the old &quot;Simple Expense Tracker&quot; app and move it to the Trash before you open this one. Keep the folder with that name in Application Support: your data is in it.</li><li>More fits on a page: cards are closer together, rows are lower, and there are fewer lines and circles. The corners of cards are rounder, and those of buttons fit them.</li><li>Colors in light mode are darker, so they are easier to read. In dark mode, popups and menus are lighter than cards.</li><li>On the phone, the app follows the size of the letters in the phone&#x27;s settings.</li><li>Net worth and Accounts have new icons.</li><li>You can search icons with more words, like petrol, salary or rent.</li><li>In the calendar, the dates you choose are one strip, and the days of other months are easier to read.</li><li>The button in the middle of the phone&#x27;s bar is a pocket. It opens when you tap it.</li><li>The pocket sleeps on the lock screen. On the Sync page it shows whether your phone and Mac can reach each other.</li><li>With no account yet, Home helps you start: add your first account, sync, or import a backup. The + button then starts with an account too.</li></ul>
+<h3>Fixed</h3>
+<ul><li>Backups made with version 0.1.0-beta.2 or older can be imported again.</li><li>When money came back to a card after its bill, the app could ask you to pay more than you owe on the card.</li><li>A screen reader says which date, account or category is chosen, and skips icons that are only decoration.</li><li>If you gave a payment a different category on two devices at the same moment, and one of those categories was deleted, the payment could end up without a category.</li><li>After you deleted the same account on two devices, payments of one day could be in a different order on each.</li></ul>
+</section>
+<section class="card"><h2>0.1.0-beta.4<time datetime="2026-12-29">29 December 2026</time></h2>
+<h3>Added</h3>
+<ul><li>Notifications on the phone, if you turn them on in Settings: a reminder the day before a payment you usually make, and 3 days before a card&#x27;s bill is due, and again the day before if it isn&#x27;t paid. On Mondays, what you spent last week. You choose the time, and a locked phone shows no names or amounts.</li><li>Settings shows when you last saved a backup on this device.</li></ul>
+<h3>Changed</h3>
+<ul><li>Update both devices: they only sync when both have this version.</li><li>Settings is now a short list that shows what everything is set to. Theme and currency open a small popup, the app lock is a switch, and categories, sync and backup each have their own page. On a Mac those open beside the list.</li></ul>
+<h3>Fixed</h3>
+<ul><li>&quot;Coming up&quot; expects a payment from the end of the month on the last day of a shorter month, and no longer a few days into the next one.</li></ul>
+</section>
+<section class="card"><h2>0.1.0-beta.3<time datetime="2026-12-28">28 December 2026</time></h2>
+<h3>Added</h3>
+<ul><li>A widget for the phone&#x27;s home screen, to add an expense, income or a card bill with one tap.</li><li>Compare a month or year with the one before: tap &quot;vs November&quot; on Home to see whether you spent and earned more or less, and which categories changed.</li><li>&quot;Where it came from&quot; on Home: your income by category, below &quot;Where it went&quot;.</li><li>Tap a category to see it over time, for a month, a year or any dates you choose. Tap a bar to see only its payments.</li><li>How much you saved: a strip below income and spending on Home fills up with the part of your income you didn&#x27;t spend, for any dates that are over. It replaces &quot;Left&quot;, which also counted loans.</li><li>Where your net worth is heading: a line at the top of Net worth says what you could have by the end of next year. Tap it for the likely range and later years. It appears after 6 months of entries.</li><li>Opening balance: fill in what an account already has when you add it, or what you owe on a card. It counts in your balance, but not as income or spending. For an account you already have, open its first income, or a card&#x27;s first expense, and tick &quot;This is the opening balance&quot;.</li></ul>
+<h3>Changed</h3>
+<ul><li>Both devices need this version to sync: the database has something new for opening balances.</li><li>Bars in graphs stand flat on their axis, and are only round at the other end.</li><li>Popups all work the same way: an X at the top right closes them, and questions have two equal buttons.</li></ul>
+<h3>Fixed</h3>
+<ul><li>On Android, the app no longer hangs when it opens after Android closed it in the background.</li><li>On Android, tapping a bar on Home works: it shows only the entries of that day or month.</li><li>Closing an account or category form asks first when it would lose what you filled in.</li><li>Tapping outside &quot;Delete this category?&quot; goes back to the category, and no longer closes it too.</li></ul>
+</section>
+<section class="card"><h2>0.1.0-beta.2<time datetime="2026-12-28">28 December 2026</time></h2>
+<h3>Added</h3>
+<ul><li>Coming up: the app notices payments that come every month, and shows them at the top of Home when the next one is due. Add one with a tap, or dismiss it.</li><li>App lock: open the app with your fingerprint, or the PIN of your phone or password of your Mac. Turn it on in Settings, and choose how soon it locks.</li><li>Hide every amount with the eye on Home and Net worth.</li><li>Remembered categories: type a name you used before, and its category is filled in. Names you used show while you type, and payments without a category offer the one their name had last time.</li><li>Credit cards: add a card to see what you owe, when to pay it, and how much of its limit is left, also when cards share one. Pay its bill, and only the part you didn&#x27;t record yet counts as spending.</li></ul>
+<h3>Changed</h3>
+<ul><li>A new account starts with tabs: Bank, Deposit, Investment or Card.</li></ul>
+<h3>Fixed</h3>
+<ul><li>The list of categories no longer opens too short after a search.</li></ul>
+</section>
+<section class="card"><h2>0.1.0-beta.1<time datetime="2026-12-26">26 December 2026</time></h2>
+<p>The first version, for Android and Mac.</p>
+<h3>Added</h3>
+<ul><li>Your month on one page: what came in, what went out and what is left, with a bar for each day.</li><li>Where your money went, by category. You can add your own categories.</li><li>Expenses, income, transfers between your own accounts, and loans.</li><li>Net worth over time, and which kinds of accounts it sits in.</li><li>Lending and borrowing: who owes you, and whom you owe.</li><li>Search in your payments by name, amount or category.</li><li>Sync between your phone and your Mac over your home Wi-Fi. Nothing goes to a server.</li><li>Export and import a backup.</li><li>Light and dark theme, and large totals in lakh and crore or million and billion.</li></ul>
+</section>
+</main>
+</body>
+</html>
